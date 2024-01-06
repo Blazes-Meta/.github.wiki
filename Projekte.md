@@ -47,7 +47,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <td><p align="center"><img height="50" src="https://github.com/Blazes-Meta/assets/blob/main/github/Meta-SMP-2-Logo.png" /></p></td>
       <td>SMP</td>
       <td>25.08.2023</td>
-      <td></td>
+      <td>ca. 15 Tage</td>
       <td>Umfasste als erstes Terralith und Nullscape</td>
     </tr>
   </tbody>
