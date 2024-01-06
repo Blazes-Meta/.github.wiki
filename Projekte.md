@@ -10,7 +10,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <th>Projekt</th>
       <th>Schwerpunkt</th>
       <th>Beginn</th>
-      <th>Laufzeit</th>
+      <th>Laufzeit*</th>
       <th>Anmerkung</th>
     </tr>
   </thead>
@@ -56,5 +56,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
     </tr>
   </tbody>
 </table>
+
+Laufzeit* bezieht sich auf die Zeit, in der vermehrt Spieler online waren
 
 
