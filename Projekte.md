@@ -1,3 +1,7 @@
+<a href="https://github-com.translate.goog/Blazes-Meta/.github/wiki/Projekte?_x_tr_sl=en&_x_tr_tl=de&_x_tr_hl=de" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/English_language.svg" height="30" alt="Translation" align="right" /></a>
+
+
+
 Blazes Meta veranstaltet regelmäßig Minecraft Projekte
 
 <table>
