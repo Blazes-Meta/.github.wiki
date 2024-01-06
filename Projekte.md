@@ -24,7 +24,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
     </tr>
     <tr>
       <td>Multicraft</td>
-      <td></td>
+      <td>SMP, Anarchie (ohne Hacks)</td>
       <td></td>
       <td></td>
       <td></td>
