@@ -37,7 +37,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <td>Meta SMP</td>
       <td>SMP <br> Bau von Gebäuden</td>
       <td>2022</td>
-      <td></td>
+      <td>ca. 3 Wochen</td>
       <td>Erstes Projekt, das auf G-Portal gehostet wurde<br>Großer Erfolg</td>
     </tr>
     <tr>
