@@ -48,7 +48,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <td></td>
     </tr>
     <tr>
-      <td><p align="center"><img height="50" src="https://github.com/Blazes-Meta/assets/blob/main/github/Meta-SMP-2-Logo.png" /></p></td>
+      <td><p align="center"><img height="50" src="https://github.com/Blazes-Meta/.github/blob/main/assets/Meta-SMP-2-Logo.png" /></p></td>
       <td>SMP <br> Bau von Gebäuden</td>
       <td>25.08.2023</td>
       <td>ca. 15 Tage</td>
