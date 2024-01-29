@@ -18,7 +18,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
     <tr>
       <td>Snapcraft</td>
       <td>SMP <br> Neuster Snapshot</td>
-      <td></td>
+      <td>Dezember 2020</td>
       <td></td>
       <td>
         Projekt, in dem kein kleiner Anteil der Teilnehmer aus fremden Communities stammte<br>
