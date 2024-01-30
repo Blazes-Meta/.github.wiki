@@ -21,8 +21,8 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <td>Dezember 2020</td>
       <td></td>
       <td>
-        Projekt, in dem kein kleiner Anteil der Teilnehmer aus fremden Communities stammte<br>
-        Gehostet auf Aternos<br>
+        Projekt, in dem kein kleiner Anteil der Teilnehmer aus fremden Communities stammte,<br>
+        Gehostet auf Aternos,<br>
         Projekt mit großem Erfolg, umfasste auch sehr kleine Streamer
       </td>
     </tr>
