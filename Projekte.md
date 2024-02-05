@@ -19,7 +19,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <td>Snapcraft</td>
       <td>SMP <br> Neuster Snapshot</td>
       <td>Dezember 2020</td>
-      <td></td>
+      <td>N/A</td>
       <td>
         Projekt, in dem kein kleiner Anteil der Teilnehmer aus fremden Communities stammte,<br>
         Gehostet auf Aternos,<br>
@@ -29,8 +29,8 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
     <tr>
       <td>Multicraft</td>
       <td>SMP <br> Anarchie (ohne Hacks)</td>
-      <td></td>
-      <td></td>
+      <td>N/A</td>
+      <td>N/A</td>
       <td></td>
     </tr>
     <tr>
@@ -53,6 +53,13 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <td>25.08.2023</td>
       <td>ca. 15 Tage</td>
       <td>Umfasste als erstes Terralith und Nullscape</td>
+    </tr>
+    <tr>
+      <td>Meta Mod SMP</td>
+      <td>SMP <br> Modded</td>
+      <td>steht aus</td>
+      <td>?</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
