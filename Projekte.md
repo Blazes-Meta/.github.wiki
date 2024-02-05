@@ -43,7 +43,7 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
     <tr>
       <td>Snapcraft 2</td>
       <td>SMP <br> Neuster Snapshot</td>
-      <td></td>
+      <td>Februar 2023</td>
       <td></td>
       <td></td>
     </tr>
