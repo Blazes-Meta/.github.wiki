@@ -38,14 +38,14 @@ Blazes Meta veranstaltet regelmäßig Minecraft Projekte
       <td>SMP <br> Bau von Gebäuden</td>
       <td>2022</td>
       <td>ca. 3 Wochen</td>
-      <td>Erstes Projekt, das auf G-Portal gehostet wurde<br>Großer Erfolg</td>
+      <td></td>
     </tr>
     <tr>
       <td>Snapcraft 2</td>
       <td>SMP <br> Neuster Snapshot</td>
-      <td>Februar 2023</td>
+      <td>26.02.2023</td>
       <td></td>
-      <td></td>
+      <td>Erstes Projekt, das auf G-Portal gehostet wurde<br>Großer Erfolg</td>
     </tr>
     <tr>
       <td><p align="center"><img height="50" src="https://github.com/Blazes-Meta/.github/blob/main/assets/Meta-SMP-2-Logo.png" /></p></td>
